@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Syne:wght@400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Instrument Sans', sans-serif;
+  --font-heading: 'Syne', sans-serif;
+  
+  --color-primary: #C85A17; /* Rust/Orange from the original screenshot */
+  --color-primary-hover: #b04e13;
+  --color-dark: #1F1F1F;
+  --color-beige: #F5F3ED; /* The distinct warm background */
+  --color-beige-dark: #EBE8E0;
+}
+
+:root {
+  --background: var(--color-beige);
+  --foreground: var(--color-dark);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Base utility classes for consistent UI layout */
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm rounded-2xl;
+}
+
+.primary-btn {
+  @apply bg-primary hover:bg-primary-hover text-white font-medium px-4 py-2 rounded-xl transition-all shadow-sm shadow-primary/20 active:scale-95 flex items-center justify-center gap-2;
+}
+
+.secondary-btn {
+  @apply bg-white hover:bg-beige-dark text-dark border border-gray-200 font-medium px-4 py-2 rounded-xl transition-all shadow-sm active:scale-95 flex items-center justify-center gap-2;
+}

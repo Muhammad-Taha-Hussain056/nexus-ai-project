@@ -1,0 +1,23 @@
+{
+  "name": "nexusai-coworker",
+  "version": "1.0.0",
+  "description": "AI Coworker plugin for the NexusAI Model Marketplace monorepo",
+  "skills": [
+    {
+      "name": "FullStackIntegration",
+      "path": "skills/FullStackIntegration",
+      "command": "/fullstack-integration"
+    },
+    {
+      "name": "TypeSafetyAudit",
+      "path": "skills/TypeSafetyAudit",
+      "command": "/type-safety-audit"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Orchestrator",
+      "path": "agents/Orchestrator"
+    }
+  ]
+}
