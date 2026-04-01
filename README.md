@@ -1,12 +1,12 @@
-# NexusAI 🚀
+﻿# NexusAI ðŸš€
 
-**AI Model Marketplace · Discover, Compare & Deploy**
+**AI Model Marketplace Â· Discover, Compare & Deploy**
 
 NexusAI is a production-grade marketplace for discovering and comparing AI models. It offers a premium glassmorphic interface that allows users to explore various AI capabilities and deploy them efficiently.
 
 ---
 
-## 🛠️ Tech Stack
+## ðŸ› ï¸ Tech Stack
 
 ### Frontend
 - **Framework**: Next.js (Turbo)
@@ -25,7 +25,7 @@ NexusAI is a production-grade marketplace for discovering and comparing AI model
 
 ---
 
-## 📂 Project Structure
+## ðŸ“‚ Project Structure
 
 - `frontend/`: Next.js web application.
 - `backend/`: Express API with MongoDB/Redis integration.
@@ -33,7 +33,7 @@ NexusAI is a production-grade marketplace for discovering and comparing AI model
 
 ---
 
-## 🚀 Quick Start
+## ðŸš€ Quick Start
 
 ### 1. Setup Backend
 ```bash
